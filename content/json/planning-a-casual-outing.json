@@ -1,0 +1,434 @@
+{
+  "topic": {
+    "id": "a907b1ab-e70d-4da7-9c1e-0370c1172e2c",
+    "title": "친구들과 가벼운 외출 계획 세우기",
+    "category": "회화",
+    "difficulty": "초급",
+    "description": "친구들과 함께 가벼운 외출 계획을 세우고, 활동을 제안하며 시간을 정하는 연습을 할 수 있는 대화입니다.",
+    "language_code": "en",
+    "total_sentences": 6
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "안녕! 이번 주말에 시간 돼?"
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "응, 돼! 뭐 하고 싶어?"
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "공원에 가는 건 어때? 날씨가 좋을 것 같아."
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "좋아! 몇 시에 만날까?"
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "오후 1시쯤 보자."
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "완벽해! 간식 좀 가져갈게."
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "Hi! Do you have time this weekend?",
+      "chunked_text": "Hi! | Do you have time this weekend?"
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "Yeah, I do! What do you want to do?",
+      "chunked_text": "Yeah, I do! | What do you want to do?"
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "How about going to the park? The weather is supposed to be nice.",
+      "chunked_text": "How about going to the park? | The weather is supposed to be nice."
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "Sounds great! What time should we meet?",
+      "chunked_text": "Sounds great! | What time should we meet?"
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "Let's meet around 1 PM.",
+      "chunked_text": "Let's meet around | 1 PM."
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "Perfect! I'll bring some snacks.",
+      "chunked_text": "Perfect! | I'll bring some snacks."
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "안녕",
+        "이번 주말",
+        "시간 돼?"
+      ],
+      "target_sentence": "Hi! Do you have time this weekend?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "응! 뭐 하고 싶어?"
+      ],
+      "target_sentence": "Yeah, I do! What do you want to do?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "공원",
+        "가는 건 어때?"
+      ],
+      "target_sentence": "How about going to the park?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "날씨",
+        "좋을 것 같아"
+      ],
+      "target_sentence": "The weather is supposed to be nice.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "좋아! 몇 시",
+        "만날까?"
+      ],
+      "target_sentence": "Sounds great! What time should we meet?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "오후 1시쯤",
+        "보자"
+      ],
+      "target_sentence": "Let's meet around 1 PM.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 7,
+      "keywords": [
+        "완벽해!"
+      ],
+      "target_sentence": "Perfect!",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 8,
+      "keywords": [
+        "간식",
+        "가져갈게"
+      ],
+      "target_sentence": "I'll bring some snacks.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "이번 주말",
+        "시간?"
+      ],
+      "target_sentence": "Hi! Do you have time this weekend?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "뭐 하고 싶어?"
+      ],
+      "target_sentence": "Yeah, I do! What do you want to do?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "공원?"
+      ],
+      "target_sentence": "How about going to the park?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "날씨?"
+      ],
+      "target_sentence": "The weather is supposed to be nice.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 13,
+      "keywords": [
+        "몇 시?"
+      ],
+      "target_sentence": "Sounds great! What time should we meet?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 14,
+      "keywords": [
+        "1시쯤"
+      ],
+      "target_sentence": "Let's meet around 1 PM.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 15,
+      "keywords": [
+        "완벽해!"
+      ],
+      "target_sentence": "Perfect!",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 16,
+      "keywords": [
+        "간식"
+      ],
+      "target_sentence": "I'll bring some snacks.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "주말?"
+      ],
+      "target_sentence": "Hi! Do you have time this weekend?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "싶어?"
+      ],
+      "target_sentence": "Yeah, I do! What do you want to do?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 19,
+      "keywords": [
+        "공원"
+      ],
+      "target_sentence": "How about going to the park?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 20,
+      "keywords": [
+        "날씨"
+      ],
+      "target_sentence": "The weather is supposed to be nice.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 21,
+      "keywords": [
+        "몇 시?"
+      ],
+      "target_sentence": "Sounds great! What time should we meet?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 22,
+      "keywords": [
+        "1시"
+      ],
+      "target_sentence": "Let's meet around 1 PM.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 23,
+      "keywords": [
+        "완벽해"
+      ],
+      "target_sentence": "Perfect!",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 24,
+      "keywords": [
+        "간식"
+      ],
+      "target_sentence": "I'll bring some snacks.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 25,
+      "keywords": [
+        "weekend?"
+      ],
+      "target_sentence": "Hi! Do you have time this weekend?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 26,
+      "keywords": [
+        "do?"
+      ],
+      "target_sentence": "Yeah, I do! What do you want to do?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 27,
+      "keywords": [
+        "park"
+      ],
+      "target_sentence": "How about going to the park?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 28,
+      "keywords": [
+        "weather"
+      ],
+      "target_sentence": "The weather is supposed to be nice.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 29,
+      "keywords": [
+        "time?"
+      ],
+      "target_sentence": "Sounds great! What time should we meet?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 30,
+      "keywords": [
+        "1 PM"
+      ],
+      "target_sentence": "Let's meet around 1 PM.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 31,
+      "keywords": [
+        "Perfect"
+      ],
+      "target_sentence": "Perfect!",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 32,
+      "keywords": [
+        "snacks"
+      ],
+      "target_sentence": "I'll bring some snacks.",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 3,
+      "korean_phrase": "공원에 가는 건 어때?",
+      "foreign_phrase": "How about going to the park?"
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "날씨가 좋을 것 같아.",
+      "foreign_phrase": "The weather is supposed to be nice."
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "몇 시에 만날까?",
+      "foreign_phrase": "What time should we meet?"
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "오후 1시쯤 보자.",
+      "foreign_phrase": "Let's meet around 1 PM."
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "간식 좀 가져갈게.",
+      "foreign_phrase": "I'll bring some snacks."
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 3,
+      "korean_text": "공원에 가는 건 어때? 날씨가 좋을 것 같아.",
+      "foreign_text": "How about going to the park? The weather is supposed to be nice.",
+      "reason": "이 문장은 외출 장소와 날씨라는 중요한 계획 요소를 제시하여 대화의 흐름을 만듭니다."
+    }
+  ]
+}

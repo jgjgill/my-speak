@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-24T02:25:16Z",
-  "total_count": 169,
+  "generated_at": "2026-12-01T05:55:51Z",
+  "total_count": 170,
   "weekly_plan": {
     "generated_at": "2026-11-29T21:59:20Z",
     "week_number": 48,
@@ -9,7 +9,7 @@
         "slug": "planning-a-casual-outing",
         "title": "친구들과 가벼운 외출 계획 세우기",
         "category": "회화",
-        "used": false
+        "used": true
       },
       {
         "slug": "understanding-transportation-maps",
@@ -194,6 +194,7 @@
     "discussing-career-goals",
     "discussing-life-goals-with-friends",
     "dealing-with-flight-delay",
-    "credit-card-statement-management"
+    "credit-card-statement-management",
+    "planning-a-casual-outing"
   ]
 }
