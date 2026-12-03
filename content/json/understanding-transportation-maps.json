@@ -1,0 +1,119 @@
+{
+  "topic": {
+    "id": "900c5edc-db48-4103-b309-ef19b79fb967",
+    "title": "교통 지도 이해하기",
+    "category": "여행",
+    "difficulty": "초급",
+    "description": "대중교통 노선도를 보고 목적지까지 가는 방법을 익힙니다.",
+    "language_code": "en",
+    "total_sentences": 7
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "안녕하세요, 이 지하철 노선도를 이해하는 데 도움이 필요합니다."
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "저는 이 노선에서 어디로 가야 할지 모르겠습니다."
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "어떤 색깔의 노선을 타야 하나요?"
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "환승을 하려면 어디로 가야 하나요?"
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "이 정류장에서 다음 역까지 얼마나 걸리나요?"
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "목적지까지 가는 가장 빠른 방법은 무엇인가요?"
+    },
+    {
+      "sentence_order": 7,
+      "korean_text": "이 지도를 보니 길을 잃지 않을 것 같아요."
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "Hello, I need help understanding this subway map.",
+      "chunked_text": "Hello, | I need help | understanding this subway map."
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "I don't know where I should go on this line.",
+      "chunked_text": "I don't know | where I should go | on this line."
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "Which colored line should I take?",
+      "chunked_text": "Which colored line | should I take?"
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "Where do I need to go if I want to transfer?",
+      "chunked_text": "Where do I need to go | if I want to transfer?"
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "How long does it take from this station to the next station?",
+      "chunked_text": "How long does it take | from this station | to the next station?"
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "What is the fastest way to get to my destination?",
+      "chunked_text": "What is the fastest way | to get to my destination?"
+    },
+    {
+      "sentence_order": 7,
+      "foreign_text": "Looking at this map, I don't think I will get lost.",
+      "chunked_text": "Looking at this map, | I don't think | I will get lost."
+    }
+  ],
+  "keyword_speeches": [],
+  "learning_points": [
+    {
+      "sentence_order": 2,
+      "korean_phrase": "이 노선에서 어디로 가야 할지",
+      "foreign_phrase": "where I should go on this line"
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "어떤 색깔의 노선",
+      "foreign_phrase": "which colored line"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "환승",
+      "foreign_phrase": "transfer"
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "정류장에서 다음 역까지",
+      "foreign_phrase": "from this station to the next station"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "목적지까지 가는 가장 빠른 방법",
+      "foreign_phrase": "the fastest way to get to my destination"
+    },
+    {
+      "sentence_order": 7,
+      "korean_phrase": "길을 잃지 않을 것 같아요",
+      "foreign_phrase": "I don't think I will get lost"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 3,
+      "korean_text": "어떤 색깔의 노선을 타야 하나요?",
+      "foreign_text": "Which colored line should I take?",
+      "reason": "교통 지도에서 특정 노선을 선택하는 방법을 묻는 핵심 질문이기 때문입니다."
+    }
+  ]
+}
