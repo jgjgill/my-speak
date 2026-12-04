@@ -1,0 +1,442 @@
+{
+  "topic": {
+    "id": "966f7650-c915-4a95-8022-8517e800bc53",
+    "title": "개인 예산 관리 계획",
+    "category": "금융",
+    "difficulty": "초급",
+    "description": "개인 예산을 관리하고 재정적 안정을 이루는 기본적인 방법을 배웁니다.",
+    "language_code": "en",
+    "total_sentences": 7
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "안녕하세요, 오늘은 개인 예산 관리 계획에 대해 이야기해 볼게요."
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "가장 먼저, 매달 얼마를 버는지 정확히 아는 것이 중요해요."
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "그 다음으로는 고정 지출과 변동 지출을 구분해 보세요."
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "불필요한 지출을 줄이면, 저축 목표를 세우기가 더 쉬워져요."
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "예산 관리 앱을 사용하면 지출을 쉽게 추적할 수 있어요."
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "꾸준한 예산 관리는 재정적 안정으로 이어집니다."
+    },
+    {
+      "sentence_order": 7,
+      "korean_text": "이런 몇 가지 간단한 단계를 통해, 더 나은 재정 상태를 만들어갈 수 있습니다."
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "Hello, let's talk about personal budget planning today.",
+      "chunked_text": "Hello, | let's talk about personal budget planning | today."
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "First, it's important to know exactly how much you earn each month.",
+      "chunked_text": "First, | it's important to know | exactly how much you earn | each month."
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "Next, try to distinguish between fixed expenses and variable expenses.",
+      "chunked_text": "Next, | try to distinguish between | fixed expenses | and variable expenses."
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "If you reduce unnecessary spending, setting savings goals becomes easier.",
+      "chunked_text": "If you reduce unnecessary spending, | setting savings goals | becomes easier."
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "Using a budgeting app can help you track spending easily.",
+      "chunked_text": "Using a budgeting app | can help you | track spending easily."
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "Consistent budget management leads to financial stability.",
+      "chunked_text": "Consistent budget management | leads to | financial stability."
+    },
+    {
+      "sentence_order": 7,
+      "foreign_text": "Through a few simple steps like these, you can build a better financial situation.",
+      "chunked_text": "Through a few simple steps like these, | you can build | a better financial situation."
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "안녕하세요",
+        "예산 관리 계획 이야기"
+      ],
+      "target_sentence": "Hello, let's talk about personal budget planning today.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "매달 얼마 버는지",
+        "정확히 알기"
+      ],
+      "target_sentence": "First, it's important to know exactly how much you earn each month.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "고정 지출",
+        "변동 지출",
+        "구분"
+      ],
+      "target_sentence": "Next, try to distinguish between fixed expenses and variable expenses.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "불필요한 지출 줄여",
+        "저축 목표 세우기"
+      ],
+      "target_sentence": "If you reduce unnecessary spending, setting savings goals becomes easier.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "예산 앱 사용",
+        "지출 쉽게 추적"
+      ],
+      "target_sentence": "Using a budgeting app can help you track spending easily.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "꾸준한 관리",
+        "재정적 안정"
+      ],
+      "target_sentence": "Consistent budget management leads to financial stability.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 7,
+      "keywords": [
+        "간단한 단계",
+        "더 나은 상태"
+      ],
+      "target_sentence": "Through a few simple steps like these, you can build a better financial situation.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 8,
+      "keywords": [
+        "예산 계획"
+      ],
+      "target_sentence": "Hello, let's talk about personal budget planning today.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "수입 알기"
+      ],
+      "target_sentence": "First, it's important to know exactly how much you earn each month.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "지출 구분"
+      ],
+      "target_sentence": "Next, try to distinguish between fixed expenses and variable expenses.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "지출 줄여",
+        "목표"
+      ],
+      "target_sentence": "If you reduce unnecessary spending, setting savings goals becomes easier.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "앱",
+        "추적"
+      ],
+      "target_sentence": "Using a budgeting app can help you track spending easily.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 13,
+      "keywords": [
+        "관리",
+        "안정"
+      ],
+      "target_sentence": "Consistent budget management leads to financial stability.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 14,
+      "keywords": [
+        "단계",
+        "상태"
+      ],
+      "target_sentence": "Through a few simple steps like these, you can build a better financial situation.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 15,
+      "keywords": [
+        "계획"
+      ],
+      "target_sentence": "Hello, let's talk about personal budget planning today.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 16,
+      "keywords": [
+        "수입"
+      ],
+      "target_sentence": "First, it's important to know exactly how much you earn each month.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "구분"
+      ],
+      "target_sentence": "Next, try to distinguish between fixed expenses and variable expenses.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "줄여"
+      ],
+      "target_sentence": "If you reduce unnecessary spending, setting savings goals becomes easier.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 19,
+      "keywords": [
+        "앱"
+      ],
+      "target_sentence": "Using a budgeting app can help you track spending easily.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 20,
+      "keywords": [
+        "관리"
+      ],
+      "target_sentence": "Consistent budget management leads to financial stability.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 21,
+      "keywords": [
+        "상태"
+      ],
+      "target_sentence": "Through a few simple steps like these, you can build a better financial situation.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 22,
+      "keywords": [
+        "planning"
+      ],
+      "target_sentence": "Hello, let's talk about personal budget planning today.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 23,
+      "keywords": [
+        "earn"
+      ],
+      "target_sentence": "First, it's important to know exactly how much you earn each month.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 24,
+      "keywords": [
+        "distinguish"
+      ],
+      "target_sentence": "Next, try to distinguish between fixed expenses and variable expenses.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 25,
+      "keywords": [
+        "reduce"
+      ],
+      "target_sentence": "If you reduce unnecessary spending, setting savings goals becomes easier.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 26,
+      "keywords": [
+        "track"
+      ],
+      "target_sentence": "Using a budgeting app can help you track spending easily.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 27,
+      "keywords": [
+        "stability"
+      ],
+      "target_sentence": "Consistent budget management leads to financial stability.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 28,
+      "keywords": [
+        "build"
+      ],
+      "target_sentence": "Through a few simple steps like these, you can build a better financial situation.",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 1,
+      "korean_phrase": "개인 예산 관리 계획",
+      "foreign_phrase": "personal budget planning"
+    },
+    {
+      "sentence_order": 2,
+      "korean_phrase": "매달 얼마를 버는지",
+      "foreign_phrase": "how much you earn each month"
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "고정 지출",
+      "foreign_phrase": "fixed expenses"
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "변동 지출",
+      "foreign_phrase": "variable expenses"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "불필요한 지출을 줄이면",
+      "foreign_phrase": "if you reduce unnecessary spending"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "저축 목표를 세우기",
+      "foreign_phrase": "setting savings goals"
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "예산 관리 앱",
+      "foreign_phrase": "budgeting app"
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "지출을 쉽게 추적",
+      "foreign_phrase": "track spending easily"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "꾸준한 예산 관리",
+      "foreign_phrase": "consistent budget management"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "재정적 안정",
+      "foreign_phrase": "financial stability"
+    },
+    {
+      "sentence_order": 7,
+      "korean_phrase": "간단한 단계를 통해",
+      "foreign_phrase": "through a few simple steps"
+    },
+    {
+      "sentence_order": 7,
+      "korean_phrase": "더 나은 재정 상태",
+      "foreign_phrase": "a better financial situation"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 4,
+      "korean_text": "불필요한 지출을 줄이면, 저축 목표를 세우기가 더 쉬워져요.",
+      "foreign_text": "If you reduce unnecessary spending, setting savings goals becomes easier.",
+      "reason": "이 문장은 예산 관리의 핵심 실천 방안(지출 통제)과 목표(저축)를 명확하게 연결하여 제시하기 때문입니다."
+    }
+  ]
+}

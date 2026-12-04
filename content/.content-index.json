@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T17:22:42Z",
-  "total_count": 171,
+  "generated_at": "2026-12-04T22:38:57Z",
+  "total_count": 172,
   "weekly_plan": {
     "generated_at": "2026-11-29T21:59:20Z",
     "week_number": 48,
@@ -21,7 +21,7 @@
         "slug": "personal-budget-planning",
         "title": "개인 예산 관리 계획",
         "category": "금융",
-        "used": false
+        "used": true
       }
     ]
   },
@@ -196,6 +196,7 @@
     "dealing-with-flight-delay",
     "credit-card-statement-management",
     "planning-a-casual-outing",
-    "understanding-transportation-maps"
+    "understanding-transportation-maps",
+    "personal-budget-planning"
   ]
 }
