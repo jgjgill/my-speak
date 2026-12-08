@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T22:38:57Z",
-  "total_count": 172,
+  "generated_at": "2026-12-08T04:30:25Z",
+  "total_count": 173,
   "weekly_plan": {
     "generated_at": "2026-12-06T22:10:23Z",
     "week_number": 49,
@@ -9,7 +9,7 @@
         "slug": "opening-savings-account",
         "title": "저축 계좌 개설하기",
         "category": "금융",
-        "used": false
+        "used": true
       },
       {
         "slug": "learning-to-cook-a-dish",
@@ -197,6 +197,7 @@
     "credit-card-statement-management",
     "planning-a-casual-outing",
     "understanding-transportation-maps",
-    "personal-budget-planning"
+    "personal-budget-planning",
+    "opening-savings-account"
   ]
 }
