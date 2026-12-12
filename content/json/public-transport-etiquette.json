@@ -1,0 +1,363 @@
+{
+  "topic": {
+    "id": "d3a5d8d3-7752-42cf-8d06-98db3315a435",
+    "title": "대중교통 에티켓",
+    "category": "일상",
+    "difficulty": "초급",
+    "description": "대중교통 이용 시 타인에게 피해를 주지 않고 편안하게 이동하기 위한 기본적인 에티켓을 배웁니다.",
+    "language_code": "en",
+    "total_sentences": 6
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "실례합니다, 자리를 좀 비켜주시겠어요? 지나가야 해서요."
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "아, 네. 제 가방 좀 치울게요."
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "감사합니다. 이 자리 비었나요?"
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "아니요, 비어있어요."
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "고맙습니다! 오늘 좀 붐비네요, 그렇죠?"
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "네, 그렇네요."
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "Excuse me, could you please make some space? I need to get past.",
+      "chunked_text": "Excuse me, | could you please make some space? | I need to get past."
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "Oh, sure. Let me move my bag.",
+      "chunked_text": "Oh, sure. | Let me move my bag."
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "Thank you. Also, is this seat taken?",
+      "chunked_text": "Thank you. | Also, | is this seat taken?"
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "No, it's free.",
+      "chunked_text": "No, | it's free."
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "Thanks! It's a bit crowded today, isn't it?",
+      "chunked_text": "Thanks! | It's a bit crowded today, | isn't it?"
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "Yes, it is.",
+      "chunked_text": "Yes, it is."
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "실례합니다",
+        "자리",
+        "비켜주시겠어요",
+        "지나가야 해요"
+      ],
+      "target_sentence": "Excuse me, could you please make some space? I need to get past.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "아",
+        "네",
+        "가방",
+        "치울게요"
+      ],
+      "target_sentence": "Oh, sure. Let me move my bag.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "감사합니다",
+        "이 자리",
+        "비었나요"
+      ],
+      "target_sentence": "Thank you. Also, is this seat taken?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "아니요",
+        "비어있어요"
+      ],
+      "target_sentence": "No, it's free.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "고맙습니다",
+        "오늘",
+        "붐비네요",
+        "그렇죠"
+      ],
+      "target_sentence": "Thanks! It's a bit crowded today, isn't it?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "네",
+        "그렇네요"
+      ],
+      "target_sentence": "Yes, it is.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 7,
+      "keywords": [
+        "실례합니다",
+        "비켜주시겠어요"
+      ],
+      "target_sentence": "Excuse me, could you please make some space?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 8,
+      "keywords": [
+        "가방",
+        "치울게요"
+      ],
+      "target_sentence": "Let me move my bag.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "자리",
+        "비었나요"
+      ],
+      "target_sentence": "Is this seat taken?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "비어있어요"
+      ],
+      "target_sentence": "It's free.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "오늘",
+        "붐비네요"
+      ],
+      "target_sentence": "It's a bit crowded today, isn't it?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "그렇네요"
+      ],
+      "target_sentence": "Yes, it is.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 13,
+      "keywords": [
+        "비켜주시겠어요"
+      ],
+      "target_sentence": "Could you please make some space?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 14,
+      "keywords": [
+        "가방"
+      ],
+      "target_sentence": "Let me move my bag.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 15,
+      "keywords": [
+        "자리"
+      ],
+      "target_sentence": "Is this seat taken?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 16,
+      "keywords": [
+        "비어있어요"
+      ],
+      "target_sentence": "It's free.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "붐비네요"
+      ],
+      "target_sentence": "It's a bit crowded today.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "네"
+      ],
+      "target_sentence": "Yes, it is.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 19,
+      "keywords": [
+        "Excuse me"
+      ],
+      "target_sentence": "Excuse me, could you please make some space?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 20,
+      "keywords": [
+        "bag"
+      ],
+      "target_sentence": "Let me move my bag.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 21,
+      "keywords": [
+        "seat"
+      ],
+      "target_sentence": "Is this seat taken?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 22,
+      "keywords": [
+        "free"
+      ],
+      "target_sentence": "It's free.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 23,
+      "keywords": [
+        "crowded"
+      ],
+      "target_sentence": "It's a bit crowded today, isn't it?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 24,
+      "keywords": [
+        "yes"
+      ],
+      "target_sentence": "Yes, it is.",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 1,
+      "korean_phrase": "자리를 좀 비켜주시겠어요?",
+      "foreign_phrase": "Excuse me, could you please make some space?"
+    },
+    {
+      "sentence_order": 2,
+      "korean_phrase": "제 가방 좀 치울게요.",
+      "foreign_phrase": "Let me move my bag."
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "이 자리 비었나요?",
+      "foreign_phrase": "Also, is this seat taken?"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "비어있어요.",
+      "foreign_phrase": "No, it's free."
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "오늘 좀 붐비네요, 그렇죠?",
+      "foreign_phrase": "Thanks! It's a bit crowded today, isn't it?"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 1,
+      "korean_text": "실례합니다, 자리를 좀 비켜주시겠어요? 지나가야 해서요.",
+      "foreign_text": "Excuse me, could you please make some space?",
+      "reason": "이 문장은 대중교통에서 다른 사람에게 공간을 요청하는 기본적인 표현으로, 에티켓의 시작점이 됩니다."
+    }
+  ]
+}
