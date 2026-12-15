@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:55:44Z",
-  "total_count": 175,
+  "generated_at": "2026-12-15T12:06:22Z",
+  "total_count": 176,
   "weekly_plan": {
     "generated_at": "2026-12-14T05:22:17Z",
     "week_number": 50,
@@ -9,7 +9,7 @@
         "slug": "favorite-sports-discussion",
         "title": "좋아하는 스포츠 토론",
         "category": "레저",
-        "used": false
+        "used": true
       },
       {
         "slug": "investment-portfolio-management",
@@ -200,6 +200,7 @@
     "personal-budget-planning",
     "opening-savings-account",
     "learning-to-cook-a-dish",
-    "public-transport-etiquette"
+    "public-transport-etiquette",
+    "favorite-sports-discussion"
   ]
 }
