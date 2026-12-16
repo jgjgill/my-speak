@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:06:22Z",
-  "total_count": 176,
+  "generated_at": "2026-12-16T22:43:17Z",
+  "total_count": 177,
   "weekly_plan": {
     "generated_at": "2026-12-14T05:22:17Z",
     "week_number": 50,
@@ -15,7 +15,7 @@
         "slug": "investment-portfolio-management",
         "title": "투자 포트폴리오 관리",
         "category": "금융",
-        "used": false
+        "used": true
       },
       {
         "slug": "explaining-complex-topics-simply",
@@ -201,6 +201,7 @@
     "opening-savings-account",
     "learning-to-cook-a-dish",
     "public-transport-etiquette",
-    "favorite-sports-discussion"
+    "favorite-sports-discussion",
+    "investment-portfolio-management"
   ]
 }

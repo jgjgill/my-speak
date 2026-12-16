@@ -1,0 +1,449 @@
+{
+  "topic": {
+    "id": "e257692f-08c7-4235-a5bc-60b796978786",
+    "title": "투자 포트폴리오 관리",
+    "category": "금융",
+    "difficulty": "초급",
+    "description": "투자 포트폴리오의 기본 개념과 관리 방법을 배우는 초급 강좌입니다.",
+    "language_code": "en",
+    "total_sentences": 8
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "A: \"안녕, 돈을 투자하는 것에 대해 생각해 본 적 있니?\""
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "B: \"응, 관심은 있는데 어디서부터 시작해야 할지 모르겠어.\""
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "A: \"그렇게 어렵지 않아. 우선 투자 포트폴리오에 대해 배우는 것이 좋아.\""
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "B: \"그게 정확히 뭐야?\""
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "A: \"그것은 위험을 줄이기 위해 주식이나 채권 같은 다양한 투자를 모아놓은 거야.\""
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "B: \"아, 그렇구나. 그럼 자산을 다양화하는 것에 관한 거지?\""
+    },
+    {
+      "sentence_order": 7,
+      "korean_text": "A: \"맞아! 그리고 정기적으로 포트폴리오를 검토하는 것도 중요해.\""
+    },
+    {
+      "sentence_order": 8,
+      "korean_text": "B: \"고마워! 이제 좀 더 자신감이 생기는 것 같아.\""
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "A: \"Hi, have you ever thought about investing your money?\"",
+      "chunked_text": "A: \"Hi, | have you ever thought about investing your money?\""
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "B: \"Yes, I'm interested, but I don't know where to start.\"",
+      "chunked_text": "B: \"Yes, | I'm interested, | but I don't know where to start.\""
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "A: \"It's not that difficult. First, it's good to learn about investment portfolios.\"",
+      "chunked_text": "A: \"It's not that difficult. | First, it's good to learn about investment portfolios.\""
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "B: \"What is that exactly?\"",
+      "chunked_text": "B: \"What is that exactly?\""
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "A: \"It's a collection of various investments, like stocks and bonds, to reduce risk.\"",
+      "chunked_text": "A: \"It's a collection of various investments, | like stocks and bonds, | to reduce risk.\""
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "B: \"Ah, I see. So, it's about diversifying your assets?\"",
+      "chunked_text": "B: \"Ah, I see. | So, it's about diversifying your assets?\""
+    },
+    {
+      "sentence_order": 7,
+      "foreign_text": "A: \"That's right! And regularly reviewing your portfolio is also important.\"",
+      "chunked_text": "A: \"That's right! | And regularly reviewing your portfolio is also important.\""
+    },
+    {
+      "sentence_order": 8,
+      "foreign_text": "B: \"Thanks! I feel a bit more confident now.\"",
+      "chunked_text": "B: \"Thanks! | I feel a bit more confident now.\""
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "\"Hi",
+        "investing your money?\""
+      ],
+      "target_sentence": "\"Hi, have you ever thought about investing your money?\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "\"Interested",
+        "don't know where to start.\""
+      ],
+      "target_sentence": "\"Yes, I'm interested, but I don't know where to start.\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "\"Not difficult",
+        "learn investment portfolios.\""
+      ],
+      "target_sentence": "\"It's not that difficult. First, it's good to learn about investment portfolios.\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "\"What is that?\""
+      ],
+      "target_sentence": "\"What is that exactly?\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "\"Collection",
+        "investments",
+        "stocks",
+        "bonds",
+        "reduce risk.\""
+      ],
+      "target_sentence": "\"It's a collection of various investments, like stocks and bonds, to reduce risk.\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "\"Diversifying assets?\""
+      ],
+      "target_sentence": "\"Ah, I see. So, it's about diversifying your assets?\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 7,
+      "keywords": [
+        "\"Regularly reviewing portfolio important.\""
+      ],
+      "target_sentence": "\"That's right! And regularly reviewing your portfolio is also important.\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 8,
+      "keywords": [
+        "\"Thanks",
+        "confident now.\""
+      ],
+      "target_sentence": "\"Thanks! I feel a bit more confident now.\"",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "\"Investing money?\""
+      ],
+      "target_sentence": "\"Hi, have you ever thought about investing your money?\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "\"Interested",
+        "start?\""
+      ],
+      "target_sentence": "\"Yes, I'm interested, but I don't know where to start.\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "\"Learn portfolios.\""
+      ],
+      "target_sentence": "\"It's not that difficult. First, it's good to learn about investment portfolios.\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "\"What is that?\""
+      ],
+      "target_sentence": "\"What is that exactly?\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 13,
+      "keywords": [
+        "\"Investments",
+        "reduce risk.\""
+      ],
+      "target_sentence": "\"It's a collection of various investments, like stocks and bonds, to reduce risk.\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 14,
+      "keywords": [
+        "\"Diversifying assets?\""
+      ],
+      "target_sentence": "\"Ah, I see. So, it's about diversifying your assets?\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 15,
+      "keywords": [
+        "\"Reviewing portfolio.\""
+      ],
+      "target_sentence": "\"That's right! And regularly reviewing your portfolio is also important.\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 16,
+      "keywords": [
+        "\"Confident.\""
+      ],
+      "target_sentence": "\"Thanks! I feel a bit more confident now.\"",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "\"Investing?\""
+      ],
+      "target_sentence": "\"Hi, have you ever thought about investing your money?\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "\"Start?\""
+      ],
+      "target_sentence": "\"Yes, I'm interested, but I don't know where to start.\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 19,
+      "keywords": [
+        "\"Portfolios?\""
+      ],
+      "target_sentence": "\"It's not that difficult. First, it's good to learn about investment portfolios.\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 20,
+      "keywords": [
+        "\"Exactly?\""
+      ],
+      "target_sentence": "\"What is that exactly?\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 21,
+      "keywords": [
+        "\"Risk?\""
+      ],
+      "target_sentence": "\"It's a collection of various investments, like stocks and bonds, to reduce risk.\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 22,
+      "keywords": [
+        "\"Diversify?\""
+      ],
+      "target_sentence": "\"Ah, I see. So, it's about diversifying your assets?\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 23,
+      "keywords": [
+        "\"Review?\""
+      ],
+      "target_sentence": "\"That's right! And regularly reviewing your portfolio is also important.\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 24,
+      "keywords": [
+        "\"Thanks.\""
+      ],
+      "target_sentence": "\"Thanks! I feel a bit more confident now.\"",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 25,
+      "keywords": [
+        "\"investing\""
+      ],
+      "target_sentence": "\"Hi, have you ever thought about investing your money?\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 26,
+      "keywords": [
+        "\"start\""
+      ],
+      "target_sentence": "\"Yes, I'm interested, but I don't know where to start.\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 27,
+      "keywords": [
+        "\"portfolios\""
+      ],
+      "target_sentence": "\"It's not that difficult. First, it's good to learn about investment portfolios.\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 28,
+      "keywords": [
+        "\"exactly\""
+      ],
+      "target_sentence": "\"What is that exactly?\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 29,
+      "keywords": [
+        "\"risk\""
+      ],
+      "target_sentence": "\"It's a collection of various investments, like stocks and bonds, to reduce risk.\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 30,
+      "keywords": [
+        "\"diversifying\""
+      ],
+      "target_sentence": "\"Ah, I see. So, it's about diversifying your assets?\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 31,
+      "keywords": [
+        "\"reviewing\""
+      ],
+      "target_sentence": "\"That's right! And regularly reviewing your portfolio is also important.\"",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 32,
+      "keywords": [
+        "\"confident\""
+      ],
+      "target_sentence": "\"Thanks! I feel a bit more confident now.\"",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 3,
+      "korean_phrase": "투자 포트폴리오",
+      "foreign_phrase": "investment portfolios"
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "위험을 줄이기 위해",
+      "foreign_phrase": "to reduce risk"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "자산을 다양화하는 것",
+      "foreign_phrase": "diversifying your assets"
+    },
+    {
+      "sentence_order": 7,
+      "korean_phrase": "정기적으로 포트폴리오를 검토하는 것",
+      "foreign_phrase": "regularly reviewing your portfolio"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 6,
+      "korean_text": "아, 그렇구나. 그럼 자산을 다양화하는 것에 관한 거지?",
+      "foreign_text": "Ah, I see. So, it's about diversifying your assets?",
+      "reason": "이 문장은 투자 포트폴리오의 핵심 개념인 '분산 투자'의 의미를 묻고 있어, 초급 학습자가 이해하기 쉬운 질문 형식으로 핵심 내용을 파악하는 데 도움을 줍니다."
+    }
+  ]
+}
