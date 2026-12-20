@@ -2,25 +2,25 @@
   "generated_at": "2026-12-16T22:43:17Z",
   "total_count": 177,
   "weekly_plan": {
-    "generated_at": "2026-12-14T05:22:17Z",
-    "week_number": 50,
+    "generated_at": "2026-12-20T18:58:46Z",
+    "week_number": 51,
     "planned_slugs": [
       {
-        "slug": "favorite-sports-discussion",
-        "title": "좋아하는 스포츠 토론",
-        "category": "레저",
-        "used": true
-      },
-      {
-        "slug": "investment-portfolio-management",
-        "title": "투자 포트폴리오 관리",
+        "slug": "understanding-bonds",
+        "title": "채권 이해하기",
         "category": "금융",
-        "used": true
+        "used": false
       },
       {
-        "slug": "explaining-complex-topics-simply",
-        "title": "어려운 주제를 간단히 설명하기",
-        "category": "회화",
+        "slug": "visiting-a-board-game-cafe",
+        "title": "보드게임 카페 방문하기",
+        "category": "레저",
+        "used": false
+      },
+      {
+        "slug": "attending-local-community-event",
+        "title": "지역 커뮤니티 행사 참여하기",
+        "category": "일상",
         "used": false
       }
     ]
