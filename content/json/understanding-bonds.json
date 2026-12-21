@@ -1,0 +1,476 @@
+{
+  "topic": {
+    "id": "e8d48a96-cc38-4038-b08f-c5f2c945c36e",
+    "title": "채권 이해하기",
+    "category": "금융",
+    "difficulty": "초급",
+    "description": "채권의 기본적인 개념과 작동 방식을 초급 수준으로 설명합니다. 채권이 무엇인지, 어떻게 돈을 빌리고 이자를 받는지 알아봅니다.",
+    "language_code": "en",
+    "total_sentences": 8
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "안녕하세요, 채권에 대해 배우고 싶어요."
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "네, 채권은 기본적으로 정부나 회사가 돈을 빌리는 방법이에요."
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "그럼 투자자는 돈을 빌려주는 사람인가요?"
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "맞아요. 투자자는 채권을 사서 빌려주는 역할을 하고 그 대가로 정해진 이자를 받아요."
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "그럼 이자는 언제 받을 수 있나요?"
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "보통 정기적으로 받게 되고, 만기가 되면 원금을 돌려받게 돼요."
+    },
+    {
+      "sentence_order": 7,
+      "korean_text": "아, 채권은 일종의 차용증 같은 거군요."
+    },
+    {
+      "sentence_order": 8,
+      "korean_text": "네, 맞아요. 안정적인 투자를 원한다면, 채권이 좋은 선택지가 될 수 있어요."
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "Hello, I want to learn about bonds.",
+      "chunked_text": "Hello, | I want to learn about bonds."
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "A bond is basically a way for governments or companies to borrow money.",
+      "chunked_text": "A bond is basically | a way for governments or companies | to borrow money."
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "So, is the investor the one lending the money?",
+      "chunked_text": "So, | is the investor | the one lending the money?"
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "That's right. The investor buys the bond, plays the role of lending, and in return, receives predetermined interest.",
+      "chunked_text": "That's right. | The investor buys the bond, | plays the role of lending, | and in return, | receives predetermined interest."
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "Then, when can I receive the interest?",
+      "chunked_text": "Then, | when can I receive the interest?"
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "You usually receive it periodically, and when it matures, you get the principal back.",
+      "chunked_text": "You usually receive it periodically, | and when it matures, | you get the principal back."
+    },
+    {
+      "sentence_order": 7,
+      "foreign_text": "Ah, so bonds are like a type of IOU.",
+      "chunked_text": "Ah, | so bonds are like | a type of IOU."
+    },
+    {
+      "sentence_order": 8,
+      "foreign_text": "Yes, that's right. If you want stable investments, bonds can be a good option.",
+      "chunked_text": "Yes, that's right. | If you want stable investments, | bonds can be a good option."
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "안녕하세요",
+        "채권"
+      ],
+      "target_sentence": "Hello, I want to learn about bonds.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "채권",
+        "정부",
+        "회사",
+        "돈 빌리는 방법"
+      ],
+      "target_sentence": "A bond is basically a way for governments or companies to borrow money.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "투자자",
+        "돈 빌려주는 사람"
+      ],
+      "target_sentence": "So, is the investor the one lending the money?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "투자자",
+        "채권 사서",
+        "빌려주는 역할",
+        "정해진 이자 받음"
+      ],
+      "target_sentence": "That's right. The investor buys the bond, plays the role of lending, and in return, receives predetermined interest.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "이자",
+        "언제 받나요"
+      ],
+      "target_sentence": "Then, when can I receive the interest?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "정기적",
+        "만기",
+        "원금 돌려받음"
+      ],
+      "target_sentence": "You usually receive it periodically, and when it matures, you get the principal back.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 7,
+      "keywords": [
+        "채권",
+        "차용증"
+      ],
+      "target_sentence": "Ah, so bonds are like a type of IOU.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 8,
+      "keywords": [
+        "안정적인 투자"
+      ],
+      "target_sentence": "Yes, that's right. If you want stable investments, bonds can be a good option.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "채권"
+      ],
+      "target_sentence": "Hello, I want to learn about bonds.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "채권",
+        "돈 빌리는 방법"
+      ],
+      "target_sentence": "A bond is basically a way for governments or companies to borrow money.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "투자자",
+        "빌려주는 사람"
+      ],
+      "target_sentence": "So, is the investor the one lending the money?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "채권",
+        "빌려주고 이자 받음"
+      ],
+      "target_sentence": "That's right. The investor buys the bond, plays the role of lending, and in return, receives predetermined interest.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 13,
+      "keywords": [
+        "이자"
+      ],
+      "target_sentence": "Then, when can I receive the interest?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 14,
+      "keywords": [
+        "정기적",
+        "원금 돌려받음"
+      ],
+      "target_sentence": "You usually receive it periodically, and when it matures, you get the principal back.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 15,
+      "keywords": [
+        "채권",
+        "차용증"
+      ],
+      "target_sentence": "Ah, so bonds are like a type of IOU.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 16,
+      "keywords": [
+        "안정적 투자"
+      ],
+      "target_sentence": "Yes, that's right. If you want stable investments, bonds can be a good option.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "채권"
+      ],
+      "target_sentence": "Hello, I want to learn about bonds.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "돈 빌리는 방법"
+      ],
+      "target_sentence": "A bond is basically a way for governments or companies to borrow money.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 19,
+      "keywords": [
+        "투자자"
+      ],
+      "target_sentence": "So, is the investor the one lending the money?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 20,
+      "keywords": [
+        "이자 받음"
+      ],
+      "target_sentence": "That's right. The investor buys the bond, plays the role of lending, and in return, receives predetermined interest.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 21,
+      "keywords": [
+        "이자"
+      ],
+      "target_sentence": "Then, when can I receive the interest?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 22,
+      "keywords": [
+        "원금 돌려받음"
+      ],
+      "target_sentence": "You usually receive it periodically, and when it matures, you get the principal back.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 23,
+      "keywords": [
+        "차용증"
+      ],
+      "target_sentence": "Ah, so bonds are like a type of IOU.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 24,
+      "keywords": [
+        "안정적"
+      ],
+      "target_sentence": "Yes, that's right. If you want stable investments, bonds can be a good option.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 25,
+      "keywords": [
+        "bonds"
+      ],
+      "target_sentence": "Hello, I want to learn about bonds.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 26,
+      "keywords": [
+        "borrow money"
+      ],
+      "target_sentence": "A bond is basically a way for governments or companies to borrow money.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 27,
+      "keywords": [
+        "investor"
+      ],
+      "target_sentence": "So, is the investor the one lending the money?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 28,
+      "keywords": [
+        "interest"
+      ],
+      "target_sentence": "That's right. The investor buys the bond, plays the role of lending, and in return, receives predetermined interest.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 29,
+      "keywords": [
+        "when"
+      ],
+      "target_sentence": "Then, when can I receive the interest?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 30,
+      "keywords": [
+        "principal back"
+      ],
+      "target_sentence": "You usually receive it periodically, and when it matures, you get the principal back.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 31,
+      "keywords": [
+        "IOU"
+      ],
+      "target_sentence": "Ah, so bonds are like a type of IOU.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 32,
+      "keywords": [
+        "stable investments"
+      ],
+      "target_sentence": "Yes, that's right. If you want stable investments, bonds can be a good option.",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 2,
+      "korean_phrase": "정부나 회사가 돈을 빌리는 방법",
+      "foreign_phrase": "a way for governments or companies to borrow money"
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "돈을 빌려주는 사람",
+      "foreign_phrase": "the one lending the money"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "빌려주는 역할을 하고",
+      "foreign_phrase": "plays the role of lending"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "정해진 이자를 받아요",
+      "foreign_phrase": "receives predetermined interest"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "정기적으로 받게 되고",
+      "foreign_phrase": "usually received periodically"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "원금을 돌려받게 돼요",
+      "foreign_phrase": "get the principal back"
+    },
+    {
+      "sentence_order": 7,
+      "korean_phrase": "채권은 일종의 차용증",
+      "foreign_phrase": "bonds are a type of IOU"
+    },
+    {
+      "sentence_order": 8,
+      "korean_phrase": "안정적인 투자를 원한다면",
+      "foreign_phrase": "If you want stable investments"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 2,
+      "korean_text": "채권은 기본적으로 정부나 회사가 돈을 빌리는 방법이에요.",
+      "foreign_text": "A bond is basically a way for governments or companies to borrow money.",
+      "reason": "이 문장은 채권의 가장 핵심적인 정의를 명확하게 제시하여, 학습자가 채권의 본질을 파악하는 데 도움을 줍니다."
+    }
+  ]
+}

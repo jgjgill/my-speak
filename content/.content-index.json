@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T22:43:17Z",
-  "total_count": 177,
+  "generated_at": "2026-12-21T22:42:15Z",
+  "total_count": 178,
   "weekly_plan": {
     "generated_at": "2026-12-20T18:58:46Z",
     "week_number": 51,
@@ -9,7 +9,7 @@
         "slug": "understanding-bonds",
         "title": "채권 이해하기",
         "category": "금융",
-        "used": false
+        "used": true
       },
       {
         "slug": "visiting-a-board-game-cafe",
@@ -202,6 +202,7 @@
     "learning-to-cook-a-dish",
     "public-transport-etiquette",
     "favorite-sports-discussion",
-    "investment-portfolio-management"
+    "investment-portfolio-management",
+    "understanding-bonds"
   ]
 }
