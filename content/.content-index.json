@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T20:48:29Z",
-  "total_count": 179,
+  "generated_at": "2026-12-25T20:43:26Z",
+  "total_count": 180,
   "weekly_plan": {
     "generated_at": "2026-12-20T18:58:46Z",
     "week_number": 51,
@@ -21,7 +21,7 @@
         "slug": "attending-local-community-event",
         "title": "지역 커뮤니티 행사 참여하기",
         "category": "일상",
-        "used": false
+        "used": true
       }
     ]
   },
@@ -204,6 +204,7 @@
     "favorite-sports-discussion",
     "investment-portfolio-management",
     "understanding-bonds",
-    "visiting-a-board-game-cafe"
+    "visiting-a-board-game-cafe",
+    "attending-local-community-event"
   ]
 }

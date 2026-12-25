@@ -1,0 +1,453 @@
+{
+  "topic": {
+    "id": "8e19e99c-1cb1-48a2-9100-eca26e8d5c19",
+    "title": "지역 커뮤니티 행사 참여하기",
+    "category": "일상",
+    "difficulty": "초급",
+    "description": "지역 커뮤니티 행사에 참여하며 필요한 표현을 배우는 콘텐츠입니다.",
+    "language_code": "en",
+    "total_sentences": 8
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "안녕하세요! 오늘 지역 행사에 참여하게 되어 기쁩니다."
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "안녕하세요! 저희 마을 축제에 오신 것을 환영합니다."
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "이 행사는 무엇인가요?"
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "오늘은 다양한 지역 예술가들의 작품을 볼 수 있고, 라이브 음악 공연도 있어요."
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "**워크숍에 참여하려면 어떻게 해야 하나요?** {How do I sign up for a workshop?}"
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "안내 데스크에서 신청서를 작성하시면 됩니다. 참가비는 무료입니다."
+    },
+    {
+      "sentence_order": 7,
+      "korean_text": "정말 감사합니다! 즐거운 시간을 보내겠습니다."
+    },
+    {
+      "sentence_order": 8,
+      "korean_text": "네, 축제를 즐기세요!"
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "A: Hello! I'm happy to participate in the local event today.",
+      "chunked_text": "A: Hello! | I'm happy to participate | in the local event today."
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "B: Hello! Welcome to our town festival.",
+      "chunked_text": "B: Hello! | Welcome to our town festival."
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "A: What is this event?",
+      "chunked_text": "A: What is this event?"
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "B: Today you can see works by various local artists, and there are also live music performances.",
+      "chunked_text": "B: Today you can see | works by various local artists, | and there are also | live music performances."
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "A: How do I sign up for a workshop?",
+      "chunked_text": "A: How do I sign up | for a workshop?"
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "B: You can fill out a form at the information desk. Participation is free.",
+      "chunked_text": "B: You can fill out a form | at the information desk. | Participation is free."
+    },
+    {
+      "sentence_order": 7,
+      "foreign_text": "A: Thank you very much! I will have a great time.",
+      "chunked_text": "A: Thank you very much! | I will have a great time."
+    },
+    {
+      "sentence_order": 8,
+      "foreign_text": "B: Yes, enjoy the festival!",
+      "chunked_text": "B: Yes, | enjoy the festival!"
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "지역 행사 참여",
+        "기쁩니다"
+      ],
+      "target_sentence": "Hello! I'm happy to participate in the local event today.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "마을 축제",
+        "환영합니다"
+      ],
+      "target_sentence": "Hello! Welcome to our town festival.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "행사",
+        "무엇인가요"
+      ],
+      "target_sentence": "What is this event?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "지역 예술가 작품",
+        "라이브 음악 공연"
+      ],
+      "target_sentence": "Today you can see works by various local artists, and there are also live music performances.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "워크숍 참여",
+        "어떻게"
+      ],
+      "target_sentence": "How do I sign up for a workshop?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "안내 데스크",
+        "신청서 작성",
+        "참가비 무료"
+      ],
+      "target_sentence": "You can fill out a form at the information desk. Participation is free.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 7,
+      "keywords": [
+        "정말 감사합니다",
+        "즐거운 시간"
+      ],
+      "target_sentence": "Thank you very much! I will have a great time.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 8,
+      "keywords": [
+        "네",
+        "축제 즐기세요"
+      ],
+      "target_sentence": "Yes, enjoy the festival!",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "행사",
+        "참여"
+      ],
+      "target_sentence": "Hello! I'm happy to participate in the local event today.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "축제",
+        "환영"
+      ],
+      "target_sentence": "Hello! Welcome to our town festival.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "무엇"
+      ],
+      "target_sentence": "What is this event?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "예술가",
+        "음악"
+      ],
+      "target_sentence": "Today you can see works by various local artists, and there are also live music performances.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 13,
+      "keywords": [
+        "워크숍"
+      ],
+      "target_sentence": "How do I sign up for a workshop?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 14,
+      "keywords": [
+        "신청",
+        "무료"
+      ],
+      "target_sentence": "You can fill out a form at the information desk. Participation is free.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 15,
+      "keywords": [
+        "감사합니다",
+        "시간"
+      ],
+      "target_sentence": "Thank you very much! I will have a great time.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 16,
+      "keywords": [
+        "즐기세요"
+      ],
+      "target_sentence": "Yes, enjoy the festival!",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "행사"
+      ],
+      "target_sentence": "Hello! I'm happy to participate in the local event today.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "환영"
+      ],
+      "target_sentence": "Hello! Welcome to our town festival.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 19,
+      "keywords": [
+        "무엇"
+      ],
+      "target_sentence": "What is this event?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 20,
+      "keywords": [
+        "공연"
+      ],
+      "target_sentence": "Today you can see works by various local artists, and there are also live music performances.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 21,
+      "keywords": [
+        "워크숍"
+      ],
+      "target_sentence": "How do I sign up for a workshop?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 22,
+      "keywords": [
+        "참여"
+      ],
+      "target_sentence": "You can fill out a form at the information desk. Participation is free.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 23,
+      "keywords": [
+        "시간"
+      ],
+      "target_sentence": "Thank you very much! I will have a great time.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 24,
+      "keywords": [
+        "즐겨"
+      ],
+      "target_sentence": "Yes, enjoy the festival!",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 25,
+      "keywords": [
+        "event"
+      ],
+      "target_sentence": "Hello! I'm happy to participate in the local event today.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 26,
+      "keywords": [
+        "welcome"
+      ],
+      "target_sentence": "Hello! Welcome to our town festival.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 27,
+      "keywords": [
+        "what"
+      ],
+      "target_sentence": "What is this event?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 28,
+      "keywords": [
+        "music"
+      ],
+      "target_sentence": "Today you can see works by various local artists, and there are also live music performances.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 29,
+      "keywords": [
+        "workshop"
+      ],
+      "target_sentence": "How do I sign up for a workshop?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 30,
+      "keywords": [
+        "sign up"
+      ],
+      "target_sentence": "You can fill out a form at the information desk. Participation is free.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 31,
+      "keywords": [
+        "time"
+      ],
+      "target_sentence": "Thank you very much! I will have a great time.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 32,
+      "keywords": [
+        "enjoy"
+      ],
+      "target_sentence": "Yes, enjoy the festival!",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 4,
+      "korean_phrase": "지역 예술가들의 작품",
+      "foreign_phrase": "works by local artists"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "라이브 음악 공연",
+      "foreign_phrase": "live music performances"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "신청서를 작성",
+      "foreign_phrase": "fill out a form"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "참가비는 무료",
+      "foreign_phrase": "participation is free"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 5,
+      "korean_text": "워크숍에 참여하려면 어떻게 해야 하나요?",
+      "foreign_text": "How do I sign up for a workshop?",
+      "reason": "This sentence directly asks about how to participate in an activity, a key action for engaging with a community event."
+    }
+  ]
+}
