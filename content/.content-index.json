@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T20:43:26Z",
-  "total_count": 180,
+  "generated_at": "2026-12-29T00:15:29Z",
+  "total_count": 181,
   "weekly_plan": {
     "generated_at": "2026-12-27T19:18:22Z",
     "week_number": 52,
@@ -9,7 +9,7 @@
         "slug": "booking-flight-ticket",
         "title": "항공권 예약하기",
         "category": "여행",
-        "used": false
+        "used": true
       },
       {
         "slug": "opening-joint-bank-account",
@@ -205,6 +205,7 @@
     "investment-portfolio-management",
     "understanding-bonds",
     "visiting-a-board-game-cafe",
-    "attending-local-community-event"
+    "attending-local-community-event",
+    "booking-flight-ticket"
   ]
 }

@@ -1,0 +1,450 @@
+{
+  "topic": {
+    "id": "9125c4bd-16c6-4d2b-b272-bb37195f8a6d",
+    "title": "항공권 예약하기",
+    "category": "여행",
+    "difficulty": "초급",
+    "description": "이 콘텐츠는 초급 학습자를 위한 항공권 예약 관련 영어 대화 스크립트를 제공합니다. 기본적인 질문과 답변을 통해 실제 여행 상황에서의 영어 표현을 익힐 수 있습니다.",
+    "language_code": "en",
+    "total_sentences": 8
+  },
+  "korean_scripts": [
+    {
+      "sentence_order": 1,
+      "korean_text": "안녕하세요, 항공권 예약을 하려고 합니다."
+    },
+    {
+      "sentence_order": 2,
+      "korean_text": "네, 어디로 가고 싶으신가요?"
+    },
+    {
+      "sentence_order": 3,
+      "korean_text": "저는 런던으로 가고 싶어요."
+    },
+    {
+      "sentence_order": 4,
+      "korean_text": "언제 여행하고 싶으신가요?"
+    },
+    {
+      "sentence_order": 5,
+      "korean_text": "다음 주 금요일에 출발하고 싶어요."
+    },
+    {
+      "sentence_order": 6,
+      "korean_text": "알겠습니다. 성함이 어떻게 되시나요?"
+    },
+    {
+      "sentence_order": 7,
+      "korean_text": "제 이름은 [이름]입니다."
+    },
+    {
+      "sentence_order": 8,
+      "korean_text": "좋습니다. 제가 런던행 항공편을 찾아보겠습니다."
+    }
+  ],
+  "foreign_scripts": [
+    {
+      "sentence_order": 1,
+      "foreign_text": "Hello, I'd like to book a flight ticket.",
+      "chunked_text": "Hello, | I'd like to book a flight ticket."
+    },
+    {
+      "sentence_order": 2,
+      "foreign_text": "Certainly. Where would you like to go?",
+      "chunked_text": "Certainly. | Where would you like to go?"
+    },
+    {
+      "sentence_order": 3,
+      "foreign_text": "I want to go to London.",
+      "chunked_text": "I want to go to London."
+    },
+    {
+      "sentence_order": 4,
+      "foreign_text": "And when would you like to travel?",
+      "chunked_text": "And when would you like to travel?"
+    },
+    {
+      "sentence_order": 5,
+      "foreign_text": "I'd like to leave next Friday.",
+      "chunked_text": "I'd like to leave next Friday."
+    },
+    {
+      "sentence_order": 6,
+      "foreign_text": "Okay, and what is your name, please?",
+      "chunked_text": "Okay, | and what is your name, please?"
+    },
+    {
+      "sentence_order": 7,
+      "foreign_text": "My name is [Name].",
+      "chunked_text": "My name is [Name]."
+    },
+    {
+      "sentence_order": 8,
+      "foreign_text": "Alright, I will look for flights to London for you.",
+      "chunked_text": "Alright, | I will look for flights to London for you."
+    }
+  ],
+  "keyword_speeches": [
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 1,
+      "keywords": [
+        "안녕하세요",
+        "항공권 예약"
+      ],
+      "target_sentence": "Hello, I'd like to book a flight ticket.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 2,
+      "keywords": [
+        "어디로 가고 싶으신가요"
+      ],
+      "target_sentence": "Certainly. Where would you like to go?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 3,
+      "keywords": [
+        "런던으로 가고 싶어요"
+      ],
+      "target_sentence": "I want to go to London.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 4,
+      "keywords": [
+        "언제 여행하고 싶으신가요"
+      ],
+      "target_sentence": "And when would you like to travel?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 5,
+      "keywords": [
+        "다음 주 금요일 출발"
+      ],
+      "target_sentence": "I'd like to leave next Friday.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 6,
+      "keywords": [
+        "성함이 어떻게 되시나요"
+      ],
+      "target_sentence": "Okay, and what is your name, please?",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 7,
+      "keywords": [
+        "제 이름은 [이름]입니다"
+      ],
+      "target_sentence": "My name is [Name].",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 1,
+      "sequence_order": 8,
+      "keywords": [
+        "런던행 항공편을 찾아보겠습니다"
+      ],
+      "target_sentence": "Alright, I will look for flights to London for you.",
+      "difficulty_percentage": 70
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 9,
+      "keywords": [
+        "예약"
+      ],
+      "target_sentence": "Hello, I'd like to book a flight ticket.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 10,
+      "keywords": [
+        "어디로"
+      ],
+      "target_sentence": "Certainly. Where would you like to go?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 11,
+      "keywords": [
+        "런던"
+      ],
+      "target_sentence": "I want to go to London.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 12,
+      "keywords": [
+        "언제"
+      ],
+      "target_sentence": "And when would you like to travel?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 13,
+      "keywords": [
+        "금요일 출발"
+      ],
+      "target_sentence": "I'd like to leave next Friday.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 14,
+      "keywords": [
+        "성함"
+      ],
+      "target_sentence": "Okay, and what is your name, please?",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 15,
+      "keywords": [
+        "이름"
+      ],
+      "target_sentence": "My name is [Name].",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 2,
+      "sequence_order": 16,
+      "keywords": [
+        "찾아보겠습니다"
+      ],
+      "target_sentence": "Alright, I will look for flights to London for you.",
+      "difficulty_percentage": 50
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 17,
+      "keywords": [
+        "예약"
+      ],
+      "target_sentence": "I'd like to book a flight ticket.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 18,
+      "keywords": [
+        "어디로"
+      ],
+      "target_sentence": "Where would you like to go?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 19,
+      "keywords": [
+        "런던"
+      ],
+      "target_sentence": "To London.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 20,
+      "keywords": [
+        "언제"
+      ],
+      "target_sentence": "When would you like to travel?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 21,
+      "keywords": [
+        "금요일"
+      ],
+      "target_sentence": "Next Friday.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 22,
+      "keywords": [
+        "성함"
+      ],
+      "target_sentence": "Your name, please?",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 23,
+      "keywords": [
+        "이름"
+      ],
+      "target_sentence": "My name is [Name].",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 3,
+      "sequence_order": 24,
+      "keywords": [
+        "찾아보겠습니다"
+      ],
+      "target_sentence": "I will look for flights.",
+      "difficulty_percentage": 30
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 25,
+      "keywords": [
+        "book"
+      ],
+      "target_sentence": "I'd like to book a flight ticket.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 26,
+      "keywords": [
+        "where"
+      ],
+      "target_sentence": "Where would you like to go?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 27,
+      "keywords": [
+        "London"
+      ],
+      "target_sentence": "I want to go to London.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 28,
+      "keywords": [
+        "when"
+      ],
+      "target_sentence": "And when would you like to travel?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 29,
+      "keywords": [
+        "Friday"
+      ],
+      "target_sentence": "I'd like to leave next Friday.",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 30,
+      "keywords": [
+        "name"
+      ],
+      "target_sentence": "And what is your name, please?",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 31,
+      "keywords": [
+        "name"
+      ],
+      "target_sentence": "My name is [Name].",
+      "difficulty_percentage": 0
+    },
+    {
+      "stage": 4,
+      "level": 4,
+      "sequence_order": 32,
+      "keywords": [
+        "look for flights"
+      ],
+      "target_sentence": "Alright, I will look for flights to London for you.",
+      "difficulty_percentage": 0
+    }
+  ],
+  "learning_points": [
+    {
+      "sentence_order": 1,
+      "korean_phrase": "항공권 예약을 하려고 합니다",
+      "foreign_phrase": "I'd like to book a flight ticket"
+    },
+    {
+      "sentence_order": 3,
+      "korean_phrase": "런던으로 가고 싶어요",
+      "foreign_phrase": "I want to go to London"
+    },
+    {
+      "sentence_order": 4,
+      "korean_phrase": "언제 여행하고 싶으신가요?",
+      "foreign_phrase": "And when would you like to travel?"
+    },
+    {
+      "sentence_order": 5,
+      "korean_phrase": "다음 주 금요일에 출발하고 싶어요",
+      "foreign_phrase": "I'd like to leave next Friday"
+    },
+    {
+      "sentence_order": 6,
+      "korean_phrase": "성함이 어떻게 되시나요?",
+      "foreign_phrase": "And what is your name, please?"
+    },
+    {
+      "sentence_order": 8,
+      "korean_phrase": "제가 런던행 항공편을 찾아보겠습니다",
+      "foreign_phrase": "I will look for flights to London for you"
+    }
+  ],
+  "highlight_sentences": [
+    {
+      "sentence_order": 3,
+      "korean_text": "저는 런던으로 가고 싶어요",
+      "foreign_text": "I want to go to London",
+      "reason": "여행의 핵심 목적지를 나타내는 가장 중요한 정보입니다."
+    }
+  ]
+}
