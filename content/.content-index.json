@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:15:29Z",
-  "total_count": 181,
+  "generated_at": "2026-12-30T21:33:05Z",
+  "total_count": 182,
   "weekly_plan": {
     "generated_at": "2026-12-27T19:18:22Z",
     "week_number": 52,
@@ -15,7 +15,7 @@
         "slug": "opening-joint-bank-account",
         "title": "공동 은행 계좌 개설하기",
         "category": "금융",
-        "used": false
+        "used": true
       },
       {
         "slug": "planning-weekend-picnic",
@@ -206,6 +206,7 @@
     "understanding-bonds",
     "visiting-a-board-game-cafe",
     "attending-local-community-event",
-    "booking-flight-ticket"
+    "booking-flight-ticket",
+    "opening-joint-bank-account"
   ]
 }
