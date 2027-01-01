@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T21:33:05Z",
-  "total_count": 182,
+  "generated_at": "2027-01-01T21:45:42Z",
+  "total_count": 183,
   "weekly_plan": {
     "generated_at": "2026-12-27T19:18:22Z",
     "week_number": 52,
@@ -21,7 +21,7 @@
         "slug": "planning-weekend-picnic",
         "title": "주말 피크닉 계획하기",
         "category": "일상",
-        "used": false
+        "used": true
       }
     ]
   },
@@ -207,6 +207,7 @@
     "visiting-a-board-game-cafe",
     "attending-local-community-event",
     "booking-flight-ticket",
-    "opening-joint-bank-account"
+    "opening-joint-bank-account",
+    "planning-weekend-picnic"
   ]
 }
